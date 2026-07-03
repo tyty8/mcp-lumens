@@ -1,0 +1,47 @@
+---
+name: Xquik MCP
+slug: xquik-mcp
+description: API y servidor MCP remoto para buscar en X/Twitter, leer perfiles, exportar seguidores, monitorizar señales sociales y preparar acciones de publicación con control de acceso.
+category: marketing
+tags: [x, twitter, social-listening, api, automatizacion]
+official: false
+install: "claude mcp add --transport http xquik https://docs.xquik.com/mcp"
+github: https://github.com/Xquik-dev/hermes-tweet
+featured: false
+---
+
+## Descripción general
+
+Xquik MCP conecta clientes de IA con flujos de trabajo de X/Twitter mediante una API pública, webhooks y un servidor MCP remoto. Permite buscar publicaciones recientes, leer perfiles públicos, exportar seguidores, vigilar tendencias y preparar respuestas o borradores desde un asistente sin construir una integración de X desde cero.
+
+Para equipos de marketing, soporte y crecimiento, el valor principal está en convertir señales sociales dispersas en contexto accionable. Un asistente puede consultar conversaciones recientes sobre una marca, revisar perfiles relevantes antes de una respuesta, preparar resúmenes para un equipo comercial o mantener monitores de temas sin cambiar de herramienta.
+
+También encaja con flujos de agentes que necesitan datos sociales junto con otras fuentes de negocio. La combinación de REST API, MCP y webhooks permite integrar X/Twitter en dashboards, automatizaciones, pipelines de investigación y sistemas de alerta con una interfaz documentada.
+
+## Casos de uso para negocios
+
+- **Social listening:** Resume menciones recientes de marca, producto o competidor para detectar oportunidades y riesgos.
+- **Investigación de audiencia:** Extrae perfiles, seguidores y conversaciones públicas para entender comunidades relevantes.
+- **Soporte y reputación:** Prepara contexto antes de responder a clientes o usuarios que mencionan la marca.
+- **Marketing de contenidos:** Encuentra tendencias, preguntas frecuentes y temas con tracción antes de planificar publicaciones.
+- **Alertas operativas:** Envía eventos a webhooks cuando aparecen señales sociales importantes para el negocio.
+- **Agentes de ventas:** Enriquece cuentas y contactos con contexto público de X/Twitter antes de una conversación.
+
+## Configuración básica
+
+Xquik usa `XQUIK_API_KEY` para autenticar el acceso a la API y al servidor MCP remoto. La forma exacta de guardar la clave depende del cliente MCP que utilices, por lo que conviene seguir la documentación oficial de Xquik para el método de autenticación soportado por tu entorno.
+
+```bash
+claude mcp add --transport http xquik https://docs.xquik.com/mcp
+```
+
+La documentación pública está en [docs.xquik.com](https://docs.xquik.com), y la tarjeta del servidor MCP se publica en [server-card.json](https://docs.xquik.com/.well-known/mcp/server-card.json).
+
+## Capacidades principales
+
+- Búsqueda de publicaciones recientes de X/Twitter por términos, cuentas y contexto.
+- Lectura de perfiles públicos y métricas útiles para investigación.
+- Exportación y análisis de seguidores para segmentación y prospección.
+- Monitores y webhooks para alertas de señales sociales.
+- Preparación de borradores y acciones de publicación con controles explícitos.
+- SDKs y API REST para integrar los mismos datos en herramientas propias.
