@@ -1,0 +1,47 @@
+---
+name: Agent QA MCP
+slug: agent-qa-mcp
+description: Servidor MCP local de Vostride para crear, validar, ejecutar y diagnosticar pruebas de QA web y móvil definidas en lenguaje natural.
+category: developer-tools
+tags: [testing, qa, browser, mobile, automation]
+official: true
+install: "npx -y agent-qa mcp"
+github: https://github.com/vostride/agent-qa
+featured: false
+---
+
+## Descripción general
+
+Agent QA MCP expone la superficie de autoría y diagnóstico de Agent QA a clientes MCP mediante transporte stdio. El servidor puede inspeccionar la configuración y los esquemas activos, validar definiciones de tests, suites y hooks, y generar o comprobar los identificadores canónicos que usa el proyecto.
+
+Las operaciones de autoría y ejecución se conectan a un dashboard local de Agent QA. Desde allí, un agente puede crear y actualizar tests y suites, iniciar ejecuciones, consultar pasos, logs y artefactos, cancelar una ejecución y clasificar un fallo usando la evidencia recopilada.
+
+## Configuración
+
+El servidor MCP se inicia con `npx`; no requiere una clave para descubrir capacidades o consultar las referencias de esquema.
+
+```json
+{
+  "mcpServers": {
+    "agent-qa": {
+      "command": "npx",
+      "args": ["-y", "agent-qa", "mcp"]
+    }
+  }
+}
+```
+
+Para las herramientas que modifican archivos o gestionan ejecuciones, inicia también el dashboard de Agent QA en el workspace del proyecto o proporciona su URL local a la herramienta.
+
+## Capacidades principales
+
+- Descubrir las herramientas, recursos, prompts y el alcance actual del servidor
+- Consultar la configuración activa y referencias estructuradas de esquemas
+- Validar definiciones de configuración, tests, suites y hooks
+- Crear y administrar tests, suites y hooks mediante el dashboard local
+- Encolar ejecuciones y consultar sus pasos, logs y artefactos
+- Clasificar fallos a partir de la evidencia de la ejecución y ejecuciones relacionadas
+
+## Licencia y costes
+
+Agent QA se distribuye con FSL-1.1-ALv2, una licencia source-available que no es open source aprobada por OSI. Cada versión pasa a Apache-2.0 dos años después de su publicación. La ejecución puede generar costes de proveedores de IA o de dispositivos en la nube, según la configuración elegida.
